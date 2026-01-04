@@ -1,0 +1,131 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8; 
+    color: #333;
+}
+
+header {
+    background-color: #34495e;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.noticia {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+    background-color: #ecf0f1;
+    transition: transform 0.3s ease;
+}
+
+.noticia:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.noticia h2 {
+    color: #e67e22; 
+    margin-top: 0;
+}
+
+.noticia .fecha {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    font-style: italic;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.noticia a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    border: 1px solid #bdc3c7;
+    padding: 14px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #34495e; 
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f7f9fb; 
+}
+
+tbody tr:hover {
+    background-color: #dce4e9;
+}
+
+.nota {
+    margin-top: 20px;
+    font-size: 0.85em;
+    color: #555;
+    padding: 10px;
+    border-left: 4px solid #3498db;
+    background-color: #e9f5ff;
+}
+
+.aumento {
+    color: #c0392b; 
+    font-weight: bold;
+}
+
+.reduccion {
+    color: #27ae60; 
+    font-weight: bold;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #34495e;
+    color: white;
+    margin-top: 40px;
+}
